@@ -54,13 +54,48 @@ Computer Science undergraduate and core member at **[@lec-org](https://github.co
 
 ### Open-Source & Maintained Work
 
-| Project | Role | What it does | Stack |
-| :--- | :--- | :--- | :--- |
-| [**codex-usage-monitor**](https://github.com/linqopsx/codex-usage-monitor) | Primary Maintainer | Local-first real-time usage, TPS/TTFT, context & quota pace monitor for OpenAI Codex (Desktop & CLI) | `Node.js` `React 19` `Codex Plugin` |
-| [**suipu** (随谱)](https://github.com/linqopsx/suipu) | Primary Maintainer | Offline, zero-dependency Android sheet music viewer with smooth hands-free auto-scrolling (`~650 KB` APK) | `Kotlin` `Android Canvas` `MIT` |
-| [**lec-org/lec-orbit**](https://github.com/lec-org/lec-orbit) | Core Contributor | Unified studio desktop workbench, floating interaction ergonomics, realtime backend & plugin workshop | `TypeScript` `Electron` `React` |
-| [**lec-org/lec-ui**](https://github.com/lec-org/lec-ui) | Studio Member | Apple HIG macOS 27 dual-layer React 19 UI library (WebGL2 Liquid Glass shell + zero-WebGL primitives) | `TypeScript` `React 19` `WebGL2` |
-| [**ai-bot**](https://github.com/linqopsx/ai-bot) | Author | Automated RSS/X ingestion, SQLite deduplication, LLM summarization & FastAPI/RSS digest pipeline | `Python` `FastAPI` `SQLAlchemy` |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Role</th>
+      <th align="left">Focus</th>
+      <th align="left">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><nobr><a href="https://github.com/linqopsx/codex-usage-monitor"><strong>codex-usage-monitor</strong></a></nobr></td>
+      <td><nobr>Maintainer</nobr></td>
+      <td>Local-first real-time usage, TPS/TTFT, context &amp; quota pace monitor for OpenAI Codex (Desktop &amp; CLI)</td>
+      <td><code>Node.js</code> <code>React 19</code> <code>Codex</code></td>
+    </tr>
+    <tr>
+      <td><nobr><a href="https://github.com/linqopsx/suipu"><strong>suipu</strong></a> (随谱)</nobr></td>
+      <td><nobr>Maintainer</nobr></td>
+      <td>Offline, zero-dependency Android sheet music viewer with smooth hands-free auto-scrolling (<code>~650 KB</code> APK)</td>
+      <td><code>Kotlin</code> <code>Canvas</code> <code>MIT</code></td>
+    </tr>
+    <tr>
+      <td><nobr><a href="https://github.com/lec-org/lec-orbit"><strong>lec-org/lec-orbit</strong></a></nobr></td>
+      <td><nobr>Core</nobr></td>
+      <td>Unified studio desktop workbench, floating interaction ergonomics, realtime backend &amp; plugin workshop</td>
+      <td><code>TypeScript</code> <code>Electron</code> <code>React</code></td>
+    </tr>
+    <tr>
+      <td><nobr><a href="https://github.com/lec-org/lec-ui"><strong>lec-org/lec-ui</strong></a></nobr></td>
+      <td><nobr>Studio</nobr></td>
+      <td>Apple HIG macOS 27 dual-layer React 19 UI library (WebGL2 Liquid Glass shell + zero-WebGL primitives)</td>
+      <td><code>TypeScript</code> <code>React 19</code> <code>WebGL2</code></td>
+    </tr>
+    <tr>
+      <td><nobr><a href="https://github.com/linqopsx/ai-bot"><strong>ai-bot</strong></a></nobr></td>
+      <td><nobr>Author</nobr></td>
+      <td>Automated RSS/X ingestion, SQLite deduplication, LLM summarization &amp; FastAPI/RSS digest pipeline</td>
+      <td><code>Python</code> <code>FastAPI</code> <code>SQLite</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
