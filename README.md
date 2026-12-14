@@ -31,12 +31,12 @@ Computer Science undergraduate and core member at **[@lec-org](https://github.co
   <tr>
     <td width="54%" valign="middle">
       <a href="https://github.com/linqopsx/codex-usage-monitor">
-        <img src="https://raw.githubusercontent.com/linqopsx/codex-usage-monitor/main/docs/preview-desktop-dark.png" alt="Codex Usage Monitor Dashboard" width="100%" />
+        <img src="https://raw.githubusercontent.com/linqopsx/codex-usage-monitor/main/docs/preview-desktop-dark-en.png" alt="Codex Usage Monitor Dashboard" width="100%" />
       </a>
     </td>
     <td width="46%" valign="top">
       <strong><a href="https://github.com/linqopsx/codex-usage-monitor">codex-usage-monitor</a></strong><br/>
-      <sub>Primary Maintainer · Node.js · React 19 · Codex Plugin · GPL-3.0</sub>
+      <sub>Primary Maintainer · Node.js · React 19 · EN / 中文 · GPL-3.0</sub>
       <br/><br/>
       A local-first, zero-telemetry real-time observability dashboard and plugin for <b>OpenAI Codex (Desktop &amp; CLI)</b>:
       <ul>
